@@ -1,4 +1,4 @@
-![CTF Image](/img/hackerlabs/el_templo_de_shole.png)
+<img height=300 width=300 src="https://raw.githubusercontent.com/dherediat97/CyberWriteUps/main/img/hackerlabs/el_templo_de_shole.png">
 
 # Resolución del CTF
 
@@ -12,7 +12,7 @@
 | Autor | cd4cwj      |
 
 
-### El creador nos comenta sobre el CVE ya mostrado, hagamos un escaneo simple con nmap.
+### El creador nos comenta sobre el CVE(CVE-2026-123158) ya mostrado, hagamos un escaneo simple con nmap.
 ![image-1](img/1.png)
 ### Intentamos iniciar sesión
 ![image-2](img/2.png)
@@ -44,6 +44,6 @@
 ![image-15](img/15.png)
 ### Aqui se puede ver la flag de root
 
-![gif](https://static.klipy.com/ii/4e7bea9f7a3371424e6c16ebc93252fe/10/91/5fhbxJKVMFGoCKfaWcZ.webp)
+![gif](https://static.klipy.com/ii/e293a233a303a98e471f78d04e13a1b0/15/13/wIoxUt7v.webp)
 
 # ¡Buen trabajo, CTF Completado!
